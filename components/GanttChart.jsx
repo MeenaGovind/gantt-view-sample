@@ -678,7 +678,6 @@ import {
 } from "date-fns";
 
 const DAY_WIDTH = 60;
-
 /* ---------- MEMBERS ---------- */
 const MEMBERS = ["Govind", "Amit", "Rohit", "Neha"];
 
