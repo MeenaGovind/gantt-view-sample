@@ -702,7 +702,6 @@ const GanttChart = ({ tasks, setTasks }) => {
   const [leftWidth, setLeftWidth] = useState(420);
   const [editing, setEditing] = useState({ id: null, field: null });
   const isDragging = useRef(false);
-
   const today = new Date();
   const [currentMonth, setCurrentMonth] = useState(new Date());
   const startDate = startOfMonth(currentMonth);
